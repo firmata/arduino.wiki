@@ -1,1 +1,1 @@
-Welcome to the arduino wiki!
+Welcome to the Firmata wiki!
