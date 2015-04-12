@@ -1,9 +1,6 @@
 ## Shift
 To add...
 
-## Stepper
-To add...
-
 ## Analog Reference.
 Set the analogReference value on an I/O board via a client library:
 
