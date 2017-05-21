@@ -14,7 +14,7 @@ The following boards have been successfully tested:
 * [Node MCU 0.9](http://nodemcu.com/index_en.html) 
 * [Node MCU 1.0](http://nodemcu.com/index_en.html) 
 * [WeMos D1](http://www.wemos.cc/Products/d1.html)
-* [ESP-12](http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family#esp-12) [Make sure you supply enough current](https://github.com/firmata/arduino/issues/303#issuecomment-298888176)
+* [ESP-12](http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family#esp-12) _Make sure to use a regulated 500 mA or greater power supply._
 
 Users have reported issues attempting to use the following ESP8266 boards with Firmata:
 
