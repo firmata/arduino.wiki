@@ -15,6 +15,7 @@ The following boards have been successfully tested:
 * [Node MCU 1.0](http://nodemcu.com/index_en.html) 
 * [WeMos D1](http://www.wemos.cc/Products/d1.html)
 * [ESP-12](http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family#esp-12) _Make sure to use a regulated 500 mA or greater power supply._
+* [ESPectro Core](https://shop.makestro.com/product/espectrocore/)
 
 Users have reported issues attempting to use the following ESP8266 boards with Firmata:
 
