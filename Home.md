@@ -1,4 +1,6 @@
-# Firmata Supported Boards
+## How to Use Firmata on Arduino Compatible Boards
+[Firmata Tutorial: How to Use Firmata on Arduino Compatible Boards](https://wiki.seeedstudio.com/ODYSSEY-X86J4105-Firmata/)
+## Firmata Supported Boards
 
 * **Seeed Studio**:
   * **Seeeduino**: https://raw.githubusercontent.com/Seeed-Studio/Seeeduino-Boards/master/package_seeeduino_index.json
